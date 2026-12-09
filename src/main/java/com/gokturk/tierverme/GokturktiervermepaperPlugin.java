@@ -248,5 +248,4 @@ public class GokturktiervermepaperPlugin extends JavaPlugin implements Listener 
 
         return false;
     }
-                                           }
-          
+                    }
